@@ -206,32 +206,32 @@ const SCORES = [
     groups: 4,
     events: [
       // the device is dormant: its swarm idles in every phone, in exact unison
-      { at: '0:00', groups: 'all', play: 'namikoko/C10-S05-swarm',     ratio: 1.0,   level: 0.45, fade: 8 },
+      { at: '0:00', groups: 'all', play: 'namikoko/C10_S05_swarm',     ratio: 1.0,   level: 0.45, fade: 8 },
       // something latches, and the click walks around the room A → B → C → D
-      { at: '0:15', groups: 'A',   play: 'namikoko/C10-S01-latch',     loop: false, level: 0.9 },
-      { at: '0:18', groups: 'B',   play: 'namikoko/C10-S01-latch',     loop: false, level: 0.9 },
-      { at: '0:21', groups: 'C',   play: 'namikoko/C10-S01-latch',     loop: false, level: 0.9 },
-      { at: '0:24', groups: 'D',   play: 'namikoko/C10-S01-latch',     loop: false, level: 0.9 },
+      { at: '0:15', groups: 'A',   play: 'namikoko/C10_S01_latch',     loop: false, level: 0.9 },
+      { at: '0:18', groups: 'B',   play: 'namikoko/C10_S01_latch',     loop: false, level: 0.9 },
+      { at: '0:21', groups: 'C',   play: 'namikoko/C10_S01_latch',     loop: false, level: 0.9 },
+      { at: '0:24', groups: 'D',   play: 'namikoko/C10_S01_latch',     loop: false, level: 0.9 },
       // relays start chattering in A and B; each group blurs into a cloud
-      { at: '0:35', groups: 'AB',  play: 'namikoko/C10-S02-relay',     ratio: 1.01,  level: 0.6,  fade: 4 },
+      { at: '0:35', groups: 'AB',  play: 'namikoko/C10_S02_relay',     ratio: 1.01,  level: 0.6,  fade: 4 },
       // the groups slide against each other
       { at: '0:55', spread: 1.005, glide: 20 },
       // the core spins up in C and D
-      { at: '1:10', groups: 'CD',  play: 'namikoko/C10-S03-core_FAV',  ratio: 1.002, level: 0.7,  fade: 12 },
+      { at: '1:10', groups: 'CD',  play: 'namikoko/C10_S03_core_FAV',  ratio: 1.002, level: 0.7,  fade: 12 },
       // the relays hand over to the core in A and B
-      { at: '1:30', groups: 'AB',  stop: 'namikoko/C10-S02-relay', fade: 15 },
-      { at: '1:30', groups: 'AB',  play: 'namikoko/C10-S03-core_FAV',  ratio: 1.002, level: 0.7,  fade: 15 },
-      { at: '1:45', groups: 'all', sound: 'namikoko/C10-S05-swarm', level: 0.25, fade: 10 },
+      { at: '1:30', groups: 'AB',  stop: 'namikoko/C10_S02_relay', fade: 15 },
+      { at: '1:30', groups: 'AB',  play: 'namikoko/C10_S03_core_FAV',  ratio: 1.002, level: 0.7,  fade: 15 },
+      { at: '1:45', groups: 'all', sound: 'namikoko/C10_S05_swarm', level: 0.25, fade: 10 },
       // boot: the sweep travels through the room A → B → C → D
-      { at: '2:00', groups: 'A',   play: 'namikoko/C10-S04-boot',      loop: false, level: 0.9 },
-      { at: '2:04', groups: 'B',   play: 'namikoko/C10-S04-boot',      loop: false, level: 0.9 },
-      { at: '2:08', groups: 'C',   play: 'namikoko/C10-S04-boot',      loop: false, level: 0.9 },
-      { at: '2:12', groups: 'D',   play: 'namikoko/C10-S04-boot',      loop: false, level: 0.9 },
+      { at: '2:00', groups: 'A',   play: 'namikoko/C10_S04_boot',      loop: false, level: 0.9 },
+      { at: '2:04', groups: 'B',   play: 'namikoko/C10_S04_boot',      loop: false, level: 0.9 },
+      { at: '2:08', groups: 'C',   play: 'namikoko/C10_S04_boot',      loop: false, level: 0.9 },
+      { at: '2:12', groups: 'D',   play: 'namikoko/C10_S04_boot',      loop: false, level: 0.9 },
       // it settles: every phone comes back into unison
       { at: '2:22', spread: 1.0, glide: 12 },
       { at: '2:22', groups: 'all', ratio: 1.0, glide: 12 },
       // one last latch, and it's on
-      { at: '2:36', groups: 'D',   play: 'namikoko/C10-S01-latch',     loop: false, level: 0.8 },
+      { at: '2:36', groups: 'D',   play: 'namikoko/C10_S01_latch',     loop: false, level: 0.8 },
       { at: '2:40', groups: 'all', stop: 'all', fade: 10 },
     ],
     end: '2:50',
